@@ -1,0 +1,36 @@
+{
+  "name": "pi-copy-last-response-extension",
+  "version": "1.0.0",
+  "description": "pi extension to copy the last assistant response",
+  "type": "module",
+  "main": "copy-last-response.ts",
+  "files": [
+    "copy-last-response.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "dev:sandbox": "bash ./scripts/dev-sandbox.sh"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "clipboard",
+    "editor",
+    "response"
+  ],
+  "author": "goinfrex",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arthur-remy/pi-copy-last-response-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/arthur-remy/pi-copy-last-response-extension/issues"
+  },
+  "homepage": "https://github.com/arthur-remy/pi-copy-last-response-extension#readme",
+  "pi": {
+    "extensions": [
+      "./copy-last-response.ts"
+    ]
+  }
+}
